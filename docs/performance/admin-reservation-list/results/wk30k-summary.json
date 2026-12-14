@@ -1,0 +1,1482 @@
+[
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "offset",
+  "p50": 36.6,
+  "p95": 47.5,
+  "rounds": [
+   38.1,
+   35.9,
+   35.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.28,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 26.62,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 9,
+  "p95": 17.4,
+  "rounds": [
+   10.4,
+   8.6,
+   8.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.29,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 8.9,
+  "p95": 14,
+  "rounds": [
+   10.3,
+   8.7,
+   8
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.25,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 1.39,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "offset",
+  "p50": 49.4,
+  "p95": 61.1,
+  "rounds": [
+   52.3,
+   48.8,
+   48.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 12.67,
+    "rows": 45060,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 26.8,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 9.3,
+  "p95": 15.5,
+  "rounds": [
+   10.5,
+   8.9,
+   8.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.3,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 22.7,
+  "p95": 36.1,
+  "rounds": [
+   24.1,
+   22.3,
+   21.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 12.91,
+    "rows": 45060,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.84,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "offset",
+  "p50": 90.8,
+  "p95": 102.5,
+  "rounds": [
+   92.2,
+   90.4,
+   90.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 54.68,
+    "rows": 90015,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 25.6,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 8.7,
+  "p95": 11.7,
+  "rounds": [
+   9.7,
+   8.6,
+   8.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.3,
+    "rows": 60,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 63.7,
+  "p95": 75.7,
+  "rounds": [
+   64.8,
+   63.2,
+   63
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 55.07,
+    "rows": 90015,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.52,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "offset",
+  "p50": 14.7,
+  "p95": 18.3,
+  "rounds": [
+   16.4,
+   14.4,
+   13.9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.27,
+    "rows": 68,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 5.03,
+    "rows": 31660,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "cursor",
+  "p50": 8.9,
+  "p95": 11.2,
+  "rounds": [
+   10,
+   8.8,
+   7.9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.28,
+    "rows": 71,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 9.7,
+  "p95": 12.9,
+  "rounds": [
+   11,
+   9.4,
+   9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.25,
+    "rows": 68,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.66,
+    "rows": 30000,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "offset",
+  "p50": 17.8,
+  "p95": 21.7,
+  "rounds": [
+   20,
+   16.2,
+   16.6
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 2.5,
+    "rows": 10536,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 5.04,
+    "rows": 31660,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "cursor",
+  "p50": 9.1,
+  "p95": 12.9,
+  "rounds": [
+   11.2,
+   8.7,
+   8.5
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.6,
+    "rows": 1285,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 12,
+  "p95": 17.5,
+  "rounds": [
+   14.3,
+   11.5,
+   11.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 2.46,
+    "rows": 10536,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.71,
+    "rows": 30000,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "offset",
+  "p50": 21.6,
+  "p95": 29.6,
+  "rounds": [
+   24.6,
+   20.7,
+   20.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 6.48,
+    "rows": 31308,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 5.12,
+    "rows": 31660,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "cursor",
+  "p50": 9.2,
+  "p95": 13.5,
+  "rounds": [
+   10.9,
+   8.7,
+   8.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.5,
+    "rows": 997,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 16.5,
+  "p95": 20.1,
+  "rounds": [
+   18.3,
+   16.1,
+   15.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 6.37,
+    "rows": 31308,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.68,
+    "rows": 30000,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 6068,
+  "method": "offset",
+  "p50": 42.2,
+  "p95": 48.5,
+  "rounds": [
+   45.9,
+   40,
+   40.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.45,
+    "rows": 366,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 31.18,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 8.7,
+  "p95": 12.2,
+  "rounds": [
+   10.6,
+   8.5,
+   8.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.42,
+    "rows": 375,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "중간",
+  "page": 152,
+  "total": 6068,
+  "method": "offset",
+  "p50": 57.6,
+  "p95": 65.7,
+  "rounds": [
+   62.1,
+   55.5,
+   56.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 15.32,
+    "rows": 45396,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 29.61,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "중간",
+  "page": 152,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 9.2,
+  "p95": 12.9,
+  "rounds": [
+   10.6,
+   8.6,
+   8.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.48,
+    "rows": 345,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "마지막",
+  "page": 303,
+  "total": 6068,
+  "method": "offset",
+  "p50": 75.2,
+  "p95": 85,
+  "rounds": [
+   78.1,
+   74.9,
+   70.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 30.55,
+    "rows": 89937,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 30.31,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "마지막",
+  "page": 303,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 9.7,
+  "p95": 12.1,
+  "rounds": [
+   10.5,
+   9.5,
+   8.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.47,
+    "rows": 390,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "rare",
+  "name": "희귀 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 3,
+  "method": "offset",
+  "p50": 42.3,
+  "p95": 53.4,
+  "rounds": [
+   43.8,
+   43,
+   40.6
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 31.16,
+    "rows": 90000,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 0,
+  "scenario": "rare",
+  "name": "희귀 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 3,
+  "method": "cursor",
+  "p50": 42.7,
+  "p95": 53.4,
+  "rounds": [
+   43.9,
+   42.7,
+   40.5
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 31.86,
+    "rows": 90000,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "offset",
+  "p50": 38,
+  "p95": 44.2,
+  "rounds": [
+   37.4,
+   39.4,
+   35.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.28,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 27.02,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 9,
+  "p95": 11.1,
+  "rounds": [
+   9.2,
+   9.2,
+   7.9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.26,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "첫",
+  "page": 1,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 9.3,
+  "p95": 11.3,
+  "rounds": [
+   9.4,
+   9.6,
+   8.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.24,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.15,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "offset",
+  "p50": 51.6,
+  "p95": 63.3,
+  "rounds": [
+   49.6,
+   53.9,
+   49.9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 12.67,
+    "rows": 45060,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 26.13,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 9.1,
+  "p95": 12.8,
+  "rounds": [
+   9.1,
+   10,
+   8.6
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.31,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "중간",
+  "page": 751,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 23,
+  "p95": 29.6,
+  "rounds": [
+   22.7,
+   23.7,
+   22
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 12.85,
+    "rows": 45060,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.44,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "offset",
+  "p50": 99.6,
+  "p95": 123.3,
+  "rounds": [
+   96.5,
+   100.8,
+   100.7
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 55.08,
+    "rows": 90015,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 26.02,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "cursor",
+  "p50": 9.4,
+  "p95": 12.1,
+  "rounds": [
+   9.3,
+   9.3,
+   9.5
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.3,
+    "rows": 60,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "all",
+  "name": "전체 목록",
+  "pos": "마지막",
+  "page": 1500,
+  "total": 30000,
+  "method": "countNoJoin",
+  "p50": 69.3,
+  "p95": 83.9,
+  "rounds": [
+   67.2,
+   69.6,
+   70
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 56.12,
+    "rows": 90015,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 2.29,
+    "rows": 0,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "offset",
+  "p50": 11.2,
+  "p95": 14.2,
+  "rounds": [
+   11.4,
+   10.5,
+   11.6
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.33,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 1.52,
+    "rows": 2490,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "cursor",
+  "p50": 8.8,
+  "p95": 10.3,
+  "rounds": [
+   9.3,
+   8.3,
+   9.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.35,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "첫",
+  "page": 1,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 7.2,
+  "p95": 8.5,
+  "rounds": [
+   7.6,
+   6.6,
+   7.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.32,
+    "rows": 60,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 0.28,
+    "rows": 830,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "offset",
+  "p50": 11.8,
+  "p95": 14.7,
+  "rounds": [
+   12,
+   11.2,
+   11.8
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 1.12,
+    "rows": 1260,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 1.57,
+    "rows": 2490,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "cursor",
+  "p50": 9,
+  "p95": 11.3,
+  "rounds": [
+   9.3,
+   8.5,
+   9.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.45,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "중간",
+  "page": 21,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 8,
+  "p95": 9.8,
+  "rounds": [
+   8.1,
+   7.7,
+   8.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 1,
+    "rows": 1260,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 0.27,
+    "rows": 830,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "offset",
+  "p50": 12.5,
+  "p95": 15.5,
+  "rounds": [
+   12.3,
+   11.6,
+   12.8
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 1.63,
+    "rows": 2460,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 1.26,
+    "rows": 2490,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "cursor",
+  "p50": 8.9,
+  "p95": 11.1,
+  "rounds": [
+   9,
+   8.6,
+   9.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.34,
+    "rows": 63,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "wait",
+  "name": "결제 대기",
+  "pos": "마지막",
+  "page": 41,
+  "total": 830,
+  "method": "countNoJoin",
+  "p50": 8.6,
+  "p95": 9.8,
+  "rounds": [
+   8.6,
+   8.3,
+   8.7
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 1.54,
+    "rows": 2460,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 0.25,
+    "rows": 830,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 6068,
+  "method": "offset",
+  "p50": 41.6,
+  "p95": 53,
+  "rounds": [
+   40.3,
+   40.3,
+   44.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.42,
+    "rows": 366,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 30,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 8.8,
+  "p95": 12.7,
+  "rounds": [
+   8.7,
+   8.8,
+   9
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.54,
+    "rows": 375,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "중간",
+  "page": 152,
+  "total": 6068,
+  "method": "offset",
+  "p50": 55.6,
+  "p95": 62.9,
+  "rounds": [
+   56,
+   55.7,
+   55.3
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 16.14,
+    "rows": 45396,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 33.78,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "중간",
+  "page": 152,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 8.6,
+  "p95": 10,
+  "rounds": [
+   8.8,
+   8.7,
+   8.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.51,
+    "rows": 345,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "마지막",
+  "page": 303,
+  "total": 6068,
+  "method": "offset",
+  "p50": 70.9,
+  "p95": 84.9,
+  "rounds": [
+   71.3,
+   70.5,
+   70.1
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 31.6,
+    "rows": 89937,
+    "t": "list"
+   },
+   {
+    "n": 1,
+    "ms": 35.21,
+    "rows": 60015,
+    "t": "count"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "common",
+  "name": "흔한 키워드",
+  "pos": "마지막",
+  "page": 303,
+  "total": 6068,
+  "method": "cursor",
+  "p50": 8.8,
+  "p95": 15.1,
+  "rounds": [
+   8.8,
+   9,
+   8.4
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 0.53,
+    "rows": 390,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "rare",
+  "name": "희귀 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 3,
+  "method": "offset",
+  "p50": 40.5,
+  "p95": 50.8,
+  "rounds": [
+   40.5,
+   41.2,
+   40.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 34.2,
+    "rows": 90000,
+    "t": "list"
+   }
+  ]
+ },
+ {
+  "db": "wk30k",
+  "index": 1,
+  "scenario": "rare",
+  "name": "희귀 키워드",
+  "pos": "첫",
+  "page": 1,
+  "total": 3,
+  "method": "cursor",
+  "p50": 40.6,
+  "p95": 52,
+  "rounds": [
+   40.6,
+   41.3,
+   40.2
+  ],
+  "queries": [
+   {
+    "n": 1,
+    "ms": 33.79,
+    "rows": 90000,
+    "t": "list"
+   }
+  ]
+ }
+]
